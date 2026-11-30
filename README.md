@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently learning full stack and AI software development with AI agents
+Working with AI agents 🤖
 
 
 ## 🌐 Socials:
